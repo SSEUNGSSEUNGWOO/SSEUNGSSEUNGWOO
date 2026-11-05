@@ -10,7 +10,7 @@
 <table width="100%">
   <tr>
     <td>
-      <a href="https://jodalfit.co.kr"><img src="assets/cards/jodalfit.svg" width="100%" alt="조달핏 — 수주 영업의 공고 탐색을 대신한다. 매일 나라장터를 뒤지는 일을 회사명 입력 한 번으로. 운영 중. 사내 수주 영업 지원에서 공개 서비스로, 2026.05 ~ 현재, 설계·개발·데이터 파이프라인. 진행 공고 11,000건 이상, 회사 벡터 34,517, 나라장터 API 8종."></a>
+      <a href="https://jodalfit.co.kr"><img src="assets/cards/jodalfit.svg" width="100%" alt="조달핏 — 수주 영업의 공고 탐색을 대신한다. 매일 나라장터를 뒤지는 일을 회사명 입력 한 번으로. 운영 중. 사내 수주 영업 지원에서 공개 서비스로, 2026.05 ~ 현재, 설계·개발·데이터 파이프라인. 진행 공고 11,000건 이상, 회사 벡터 91,585, 나라장터 API 8종."></a>
       <b><a href="https://github.com/SSEUNGSSEUNGWOO/jodalfit">조달핏</a></b> · <a href="https://jodalfit.co.kr">jodalfit.co.kr</a> — 담당자가 매일 나라장터를 뒤져 "우리가 들어갈 수 있는 공고"를 골라내던 일을 대신한다. 키워드 알림(<a href="https://github.com/SSEUNGSSEUNGWOO/g2b-monitor">g2b-monitor</a>)으로 시작해 등록업종·공급물품·수주이력 임베딩 매칭으로 바꿨고, 자격 하드 필터가 먼저다. 교육이 아닌 도메인을 데이터 구조부터 익혀 만들었다. 근거는 <a href="https://github.com/SSEUNGSSEUNGWOO/jodalfit#2-핵심-알고리즘-2026-05-25-pivot--업종-메인--동적-가중치">README 2장</a>.
     </td>
   </tr>
