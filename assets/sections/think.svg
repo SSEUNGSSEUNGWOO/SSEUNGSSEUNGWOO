@@ -14,5 +14,5 @@
   <text x="48" y="288" font-size="16" fill="#2dd4bf" font-family="'JetBrains Mono', Consolas, monospace">03</text>
   <text x="96" y="288" font-size="23"><tspan font-weight="700" fill="#f8fafc">실데이터로 가설을 검증하고,</tspan><tspan dx="10" fill="#94a3b8">결과에 따라 기능 범위와 설계를 조정한다. 조달핏: 수주이력 매칭 1.1% → 업종 중심.</tspan></text>
   <text x="48" y="358" font-size="16" fill="#2dd4bf" font-family="'JetBrains Mono', Consolas, monospace">04</text>
-  <text x="96" y="358" font-size="23"><tspan font-weight="700" fill="#f8fafc">운영 중 확인된 오류를 회귀 테스트에 반영한다.</tspan><tspan dx="10" fill="#94a3b8">테스트 자동화 · RLS 정책은 2026 하반기 보강 중.</tspan></text></g>
+  <text x="96" y="358" font-size="23"><tspan font-weight="700" fill="#f8fafc">운영 중 확인된 오류를 회귀 테스트에 반영한다.</tspan><tspan dx="10" fill="#94a3b8">조달핏 화면 검사 18종 · CBT E2E 64개.</tspan></text></g>
 </svg>

@@ -50,7 +50,7 @@ def roles() -> str:
     ]) + col(624, "AI · SYSTEM ENGINEERING", [
         ("교육 · 조달 · 영업", " 3개 도메인 시스템"),
         ("임베딩 매칭 · LLM 파이프라인", " 설계"),
-        ("웹 · API · DB · 배포", " 직접 구현"),
+        ("AI 도구로 구현", " · 설계 · 검증은 직접"),
     ])
     body += f'''
   <circle cx="600" cy="148" r="22" fill="{INK}" stroke="#ffffff" stroke-opacity="0.2"/>
@@ -64,7 +64,7 @@ def think() -> str:
         ("현업 요구사항을 정리하고,", "구현 후 운영 담당자와 업무 흐름을 검증한다."),
         ("주요 설계 결정과 운영 절차를 문서화하고,", "변경 시 갱신한다. 저장소마다 설계 문서와 운영 가이드."),
         ("실데이터로 가설을 검증하고,", "결과에 따라 기능 범위와 설계를 조정한다. 조달핏: 수주이력 매칭 1.1% → 업종 중심."),
-        ("운영 중 확인된 오류를 회귀 테스트에 반영한다.", "테스트 자동화 · RLS 정책은 2026 하반기 보강 중."),
+        ("운영 중 확인된 오류를 회귀 테스트에 반영한다.", "조달핏 화면 검사 18종 · CBT E2E 64개."),
     ]
     body = header("02", "How I work")
     for i, (b, rest) in enumerate(items):
@@ -78,9 +78,9 @@ def think() -> str:
 # ── Stack ───────────────────────────────────────────────────
 def stack() -> str:
     rows = [
-        ("운영 중 서비스 · AI", ["Python", "TypeScript", "Next.js", "FastAPI", "PostgreSQL · pgvector", "Claude API", "RAG", "임베딩 매칭"]),
-        ("AI · NLP 실험", ["BERT", "t-SNE", "하이브리드 검색", "리랭커", "Multi-agent", "Claude Code CLI"]),
-        ("배포 · 운영", ["Vercel", "GitHub Actions", "Supabase", "Agora", "Bun · uv"]),
+        ("운영 중 서비스 · AI", ["Python", "TypeScript", "Next.js", "FastAPI", "PostgreSQL · pgvector", "Gemini 임베딩", "Claude API", "임베딩 매칭"]),
+        ("AI · NLP 실험", ["KLUE-BERT 파인튜닝", "XGBoost", "LangGraph", "하이브리드 검색 · RRF", "리랭커", "Multi-agent"]),
+        ("배포 · 운영", ["Vercel", "Railway", "GitHub Actions", "Supabase", "Daily", "Playwright", "Bun · uv"]),
     ]
     body = header("03", "Stack")
     y = 150
@@ -113,7 +113,7 @@ def where() -> str:
 # ── Projects header ─────────────────────────────────────────
 def projects_header() -> str:
     body = header("01", "Projects") + f'''
-  <text x="{W-48}" y="62" font-size="17" fill="{MUTED}" text-anchor="end">교육 · 공공조달 · 영업 · 교육용 6개 시스템</text>'''
+  <text x="{W-48}" y="62" font-size="17" fill="{MUTED}" text-anchor="end">공공조달 · 교육 운영 · 평가 · 영업 5개 시스템</text>'''
     return panel(104, body, "Projects")
 
 

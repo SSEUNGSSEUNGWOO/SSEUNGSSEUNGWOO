@@ -3,7 +3,7 @@
 - card: 2단 카드 (1200×750) — 스크린샷 또는 도식
 카드마다 accent 색이 다르고, 상태 칩 색은 공통(운영 중=초록, 사용 중=연두, 개발 중=파랑).
 """
-import base64, io, pathlib, random
+import base64, io, pathlib
 
 SRC = pathlib.Path(__file__).parent / "src"
 OUT = pathlib.Path(__file__).parent.parent / "assets" / "cards"
@@ -147,27 +147,6 @@ def pipeline_inner(accent):
     </g>'''
 
 
-# ── 도식: AI쏙 픽셀·토큰 모티프 ─────────────────────────────
-def nolai_inner(accent):
-    x0, y0 = 60, 184
-    random.seed(7)
-    palette = ["#f472b6", "#a78bfa", "#38bdf8", "#34d399", "#fbbf24", "#f8fafc"]
-    cells = "".join(
-        f'<rect x="{x0+70+c*52}" y="{y0+50+r*52}" width="44" height="44" rx="8" fill="{random.choice(palette)}" fill-opacity="{random.choice([0.9,0.6,0.35])}"/>'
-        for r in range(6) for c in range(9) if random.random() < 0.55)
-    tokens = ["임베딩", "토큰", "픽셀", "벡터", "비트", "학습 데이터"]
-    chips = "".join(
-        f'<rect x="{x0+600}" y="{y0+48+i*60}" width="{80+len(t)*22}" height="44" rx="22" fill="{accent}" fill-opacity="{0.9-i*0.12}"/>'
-        f'<text x="{x0+600+(80+len(t)*22)/2}" y="{y0+48+i*60+29}" font-size="20" font-weight="700" fill="#0b1220" text-anchor="middle">{t}</text>'
-        for i, t in enumerate(tokens))
-    return f'''
-    <rect x="{x0}" y="{y0}" width="1080" height="436" fill="#0b1220"/>
-    {cells}
-    <g font-family="{FONT}">{chips}
-      <text x="{x0+540}" y="{y0+410}" font-size="18" fill="#94a3b8" text-anchor="middle">10~13세가 AI 작동 원리를 손으로 만지며 배우는 웹 놀이터 · 배포 전</text>
-    </g>'''
-
-
 OUTS = {
     "kbrain-ems": hero(
         "kbrain-ems", "#34d399", "교육 운영 시스템", ["모집부터 수료·결과보고까지", "교육 운영 데이터를 한 시스템에서 관리"],
@@ -180,11 +159,11 @@ OUTS = {
         [("108", "최대 동시 응시"), ("1,466", "누적 응시"), ("1,376", "고유 응시자")],
         ["실시험 운영 집계 (부하테스트 아님) · 동시 응시 설계 기준은 100명", "소스는 회사 자산이라 비공개, 사례 문서 공개"]),
     "jodalfit": hero(
-        "jodalfit", "#2dd4bf", "조달핏", ["수주 영업의 공고 탐색을 대신한다", "매일 나라장터를 뒤지는 일을 회사명 입력 한 번으로"],
-        "운영 중", "사내 수주 영업 지원 → 공개 서비스 (jodalfit.co.kr)", "2026.05 ~ 현재 · 개발 후 운영 병행", "설계 · 개발 · 데이터 파이프라인",
-        [("11,000+", "진행 공고"), ("34,517", "회사 벡터"), ("8종", "나라장터 API")],
-        ["자격(면허 · 지역 · 마감) 하드 필터 → pgvector 코사인 → 가중치 랭킹 → LLM 설명",
-         "수주이력 중심 설계는 실데이터 매칭 1.1% 확인 후 업종 중심으로 피벗"]),
+        "jodalfit", "#2dd4bf", "조달핏", ["회사 이름 하나로 검토할 만한", "나라장터 입찰공고 20건을 추린다"],
+        "운영 중", "개인 서비스 (jodalfit.co.kr)", "2026.05 ~ 현재 · 혼자 운영", "기획 · 설계 · 검증 · 운영",
+        [("16,921", "30일 방문자"), ("142", "가입 회원"), ("59%", "20건 안 낙찰 공고")],
+        ["자격 제외 → 임베딩 유사도 → 점수표 · 변경마다 3,000곳 × 3시점으로 전후 비교",
+         "방문자 2026-11-20 ~ 12-19 집계 · 운영 중 서비스라 소스 비공개, 사례 문서 공개"]),
     "daeasy": card(
         "daeasy", "#60a5fa", "DAEASY", "기업·공공기관 교육 문의를 받는 B2B 영업 채널 — 과정 · 사례 · 인사이트 · AI 체험관",
         "운영 중", "daeasy.co.kr", "1", "출구 · 모든 동선이 교육 문의로 모인다 · 고객 회원 · 어드민 · 자동 발행 2종",
@@ -193,10 +172,6 @@ OUTS = {
         "agent-pipeline", "#fbbf24", "Agent Pipeline", "검토자가 통과시킬 때까지 작업 → 검토 → 수정을 반복하는 오케스트레이터",
         "사용 중", "python", "PASS", "까지 다음 단계로 못 간다 · 자동 검토·수정 루프 구현",
         "개인 프로젝트 · 2026.03 ~ · AX Team(에이전트 6명 토론 시뮬레이터)의 한계 분석에서 출발", inner=pipeline_inner("#fbbf24")),
-    "nolai": card(
-        "nolai", "#f472b6", "AI쏙", "초등학생이 임베딩 · 벡터검색 · 토큰을 글이 아니라 손으로 익히는 웹 놀이터",
-        "운영 중", "nolai.vercel.app", "10~13", "세 대상 · 무료 · 회원가입 없음",
-        "개인 프로젝트 · 2026.08 ~ · 설계 · 개발 · 배포"),
 }
 
 for name, svg in OUTS.items():
