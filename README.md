@@ -57,6 +57,7 @@
 - [rag](https://github.com/SSEUNGSSEUNGWOO/rag) — 청킹 6종 × 임베딩 2종으로 문서를 넣고, 벡터 + BM25 결합 검색과 리랭커까지 구현 (품질 평가는 미완)
 - [AX Team](https://github.com/SSEUNGSSEUNGWOO/AX-team) — 성향이 다른 에이전트 6명의 토론 · 투표 · 합의 시뮬레이터
 - [diabetes-food-detection](https://github.com/SSEUNGSSEUNGWOO/diabetes-food-detection) — DETR 객체 탐지 end-to-end
+- [댕슐랭 견종 분류](https://github.com/NeuRack4/dog-classifier-models) — 5인 팀 프로젝트의 AI 서비스 담당. 전이학습으로 백본 3종을 같은 조건에서 비교해 120종 분류 검증 정확도 77.9% → 86.9%, GradCAM으로 판단 근거 시각화
 
 아카이브입니다. 모델을 직접 학습시키고 돌려 본 기록이라 남겨 둡니다.
 
