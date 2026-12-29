@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Agent Pipeline — 작업, 검토, 수정을 검토자가 통과시킬 때까지 반복한다">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3d4a45"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c43"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e5482d"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f5f6f4"/>
+  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif" text-anchor="middle">
+    <rect x="330" y="120" width="620" height="480" rx="20" fill="none" stroke="#d5dad6" stroke-width="2" stroke-dasharray="10 10"/>
+    <text x="640" y="162" font-size="20" fill="#3d4a45" letter-spacing="3">단계 1 … N</text>
+
+    <rect x="70" y="220" width="200" height="120" rx="14" fill="#ffffff" stroke="#d5dad6" stroke-width="2"/>
+    <text x="170" y="275" font-size="28" font-weight="700" fill="#101514">tasks.json</text>
+    <text x="170" y="310" font-size="20" fill="#3d4a45">할 일 목록</text>
+
+    <rect x="380" y="220" width="200" height="120" rx="14" fill="#ffffff" stroke="#d5dad6" stroke-width="2"/>
+    <text x="480" y="275" font-size="30" font-weight="700" fill="#101514">작업</text>
+    <text x="480" y="310" font-size="20" fill="#3d4a45">초안을 만든다</text>
+
+    <rect x="700" y="220" width="200" height="120" rx="14" fill="#0f5c43"/>
+    <text x="800" y="275" font-size="30" font-weight="700" fill="#ffffff">검토</text>
+    <text x="800" y="310" font-size="20" fill="#dbe6e0">PASS / FAIL</text>
+
+    <rect x="540" y="440" width="200" height="120" rx="14" fill="#fdeee9" stroke="#e5482d" stroke-width="2"/>
+    <text x="640" y="495" font-size="30" font-weight="700" fill="#b8361d">수정</text>
+    <text x="640" y="530" font-size="20" fill="#b8361d">지적을 반영한다</text>
+
+    <rect x="1010" y="220" width="200" height="120" rx="14" fill="#ffffff" stroke="#0f5c43" stroke-width="2"/>
+    <text x="1110" y="275" font-size="28" font-weight="700" fill="#0f5c43">다음 단계</text>
+    <text x="1110" y="310" font-size="20" fill="#3d4a45">결과를 넘긴다</text>
+
+    <line x1="270" y1="280" x2="372" y2="280" stroke="#3d4a45" stroke-width="3" marker-end="url(#a)"/>
+    <line x1="580" y1="280" x2="692" y2="280" stroke="#3d4a45" stroke-width="3" marker-end="url(#a)"/>
+    <line x1="900" y1="280" x2="1002" y2="280" stroke="#0f5c43" stroke-width="3" marker-end="url(#g)"/>
+    <text x="951" y="262" font-size="20" font-weight="700" fill="#0f5c43">PASS</text>
+    <path d="M800 340 L800 500 L748 500" fill="none" stroke="#e5482d" stroke-width="3" marker-end="url(#r)"/>
+    <text x="838" y="430" font-size="20" font-weight="700" fill="#e5482d">FAIL</text>
+    <path d="M540 500 L480 500 L480 348" fill="none" stroke="#e5482d" stroke-width="3" marker-end="url(#r)"/>
+
+    <text x="640" y="662" font-size="22" fill="#3d4a45">호출마다 새 세션 · 단계 결과는 저장해 두고 이어서 실행 · 도메인 지식은 프롬프트 파일에만</text>
+  </g>
+</svg>

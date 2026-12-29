@@ -6,15 +6,49 @@
 
 ## 만들어 운영한 것
 
-| 프로젝트 | 무엇을 하나 | 규모 |
-|---|---|---|
-| **[조달핏](https://github.com/SSEUNGSSEUNGWOO/jodalfit-casestudy)** · [jodalfit.co.kr](https://jodalfit.co.kr) | 회사 이름 하나로 검토할 만한 나라장터 입찰공고 20건을 추린다. 면허 · 지역 자격은 점수가 아니라 제외로 처리하고, 추천을 바꿀 때마다 회사 3,000곳을 과거 세 시점으로 되돌려 전후를 잰다 | 30일 방문자 16,921명 · 가입 142명<br>개인 서비스 · 2026.05 ~ |
-| **[교육 운영 시스템](https://github.com/SSEUNGSSEUNGWOO/ems-casestudy)** | 모집 · 선발 · 출결 · 과제 · 수료 · 설문 · 결과보고를 한 시스템으로. 서술형 채점에 LLM을 쓰되 1차 보조까지만, 최종 승인은 운영자 | 기수 41개 · 지원 8,180건 · 수료 1,449명<br>행안부 · NIA AI 챔피언 사업 · 2026.04 ~ |
-| **[인증평가 CBT](https://github.com/SSEUNGSSEUNGWOO/cbt-casestudy)** | 문항 관리 · 응시 · 실시간 화상 감독 · 녹화 · 채점 · 답안 내보내기. 정답 노출과 타이머 오작동을 구조에서 없앴다 | 최대 동시 응시 108명 · 누적 1,466명<br>2026.07 ~ |
-| **[DAEASY](https://github.com/SSEUNGSSEUNGWOO/daeasy-casestudy)** · [daeasy.co.kr](https://daeasy.co.kr) | 교육 문의를 받는 B2B 사이트. 인사이트 글을 자동 발행하되 작성과 평가를 다른 모델에 맡기고 합격 판정은 코드가 한다 | 고객 회원 · 어드민 · 자동 발행 2종<br>2026.05 ~ |
-| **[Agent Pipeline](https://github.com/SSEUNGSSEUNGWOO/agent-pipeline)** | 단계를 선언하면 검토자가 PASS를 낼 때까지 작업 → 검토 → 수정을 반복하는 오케스트레이터 | 개인 도구 · 2026.03 ~ |
-
-조달핏은 운영 중인 서비스라, 나머지 셋은 회사 자산이라 소스가 비공개입니다. 대신 사례 문서에 배경 · 설계 결정 · 트레이드오프 · 남은 과제를 적어 두었습니다.
+<table>
+  <tr valign="top">
+    <td width="50%">
+      <a href="https://jodalfit.co.kr"><img src="assets/jodalfit.png" width="100%" alt="조달핏 첫 화면"></a>
+      <b><a href="https://github.com/SSEUNGSSEUNGWOO/jodalfit-casestudy">조달핏</a></b> · <a href="https://jodalfit.co.kr">jodalfit.co.kr</a><br>
+      회사 이름 하나로 검토할 만한 나라장터 입찰공고 20건을 추린다. 면허 · 지역 자격은 점수가 아니라 제외로 처리하고, 추천을 바꿀 때마다 회사 3,000곳을 과거 세 시점으로 되돌려 전후를 잰다.<br>
+      <sub>30일 방문자 16,921명 · 가입 142명 · 개인 서비스 · 2026.05 ~</sub>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/SSEUNGSSEUNGWOO/ems-casestudy"><img src="assets/ems.png" width="100%" alt="교육 운영 시스템 대시보드"></a>
+      <b><a href="https://github.com/SSEUNGSSEUNGWOO/ems-casestudy">교육 운영 시스템</a></b><br>
+      모집 · 선발 · 출결 · 과제 · 수료 · 설문 · 결과보고를 한 시스템으로 옮겼다. 서술형 채점에 LLM을 쓰되 1차 보조까지만 맡기고 최종 승인은 운영자가 한다.<br>
+      <sub>기수 41개 · 지원 8,180건 · 수료 1,449명 · 행안부 · NIA AI 챔피언 사업 · 2026.04 ~</sub>
+    </td>
+  </tr>
+  <tr valign="top">
+    <td width="50%">
+      <a href="https://github.com/SSEUNGSSEUNGWOO/cbt-casestudy"><img src="assets/cbt.png" width="100%" alt="인증평가 CBT 관리자 대시보드"></a>
+      <b><a href="https://github.com/SSEUNGSSEUNGWOO/cbt-casestudy">인증평가 CBT</a></b><br>
+      문항 관리 · 응시 · 실시간 화상 감독 · 녹화 · 채점 · 답안 내보내기를 한 시스템에서 한다. 정답 노출과 타이머 오작동을 구조에서 없앴다.<br>
+      <sub>최대 동시 응시 108명 · 누적 1,466명 · 2026.07 ~</sub>
+    </td>
+    <td width="50%">
+      <a href="https://daeasy.co.kr"><img src="assets/daeasy.png" width="100%" alt="DAEASY 첫 화면"></a>
+      <b><a href="https://github.com/SSEUNGSSEUNGWOO/daeasy-casestudy">DAEASY</a></b> · <a href="https://daeasy.co.kr">daeasy.co.kr</a><br>
+      교육 문의를 받는 B2B 사이트. 인사이트 글을 자동 발행하되 작성과 평가를 다른 모델에 맡기고 합격 판정은 코드가 한다.<br>
+      <sub>고객 회원 · 어드민 · 자동 발행 2종 · 2026.05 ~</sub>
+    </td>
+  </tr>
+  <tr valign="top">
+    <td width="50%">
+      <a href="https://github.com/SSEUNGSSEUNGWOO/agent-pipeline"><img src="assets/agent-pipeline.svg" width="100%" alt="Agent Pipeline — 작업, 검토, 수정을 검토자가 통과시킬 때까지 반복"></a>
+      <b><a href="https://github.com/SSEUNGSSEUNGWOO/agent-pipeline">Agent Pipeline</a></b><br>
+      단계를 선언하면 검토자가 PASS를 낼 때까지 작업 → 검토 → 수정을 반복하는 오케스트레이터.<br>
+      <sub>개인 도구 · 2026.03 ~</sub>
+    </td>
+    <td width="50%">
+      <b>소스 공개 범위</b><br>
+      조달핏은 운영 중인 서비스라, 교육 운영 시스템 · CBT · DAEASY는 회사 자산이라 소스가 비공개입니다. 대신 각 사례 문서에 배경 · 설계 결정 · 트레이드오프 · 남은 과제를 적어 두었습니다. 코드는 면접에서 화면 공유로 설명할 수 있습니다.<br><br>
+      Agent Pipeline과 아래 실험 저장소는 코드가 공개돼 있습니다.
+    </td>
+  </tr>
+</table>
 
 ## AI · ML 실험
 
