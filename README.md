@@ -23,9 +23,9 @@
   </tr>
   <tr valign="top">
     <td width="50%">
-      <a href="https://github.com/SSEUNGSSEUNGWOO/cbt-casestudy"><img src="assets/cbt.png" width="100%" alt="인증평가 CBT 관리자 대시보드"></a>
-      <b><a href="https://github.com/SSEUNGSSEUNGWOO/cbt-casestudy">인증평가 CBT</a></b><br>
-      출제부터 화상 감독 · 채점까지, 온라인 인증 시험을 한곳에서 치르는 시스템.<br>
+      <a href="https://public-ai.kr"><img src="assets/cbt.png" width="100%" alt="Public-AI 첫 화면"></a>
+      <b><a href="https://github.com/SSEUNGSSEUNGWOO/cbt-casestudy">Public-AI</a></b> · <a href="https://public-ai.kr">public-ai.kr</a><br>
+      출제부터 실시간 화상 감독 · 채점까지, 온라인 시험을 한곳에서 치르는 평가 플랫폼.<br>
       <sub>최대 동시 응시 108명 · 누적 1,466명 · 2026.07 ~</sub>
     </td>
     <td width="50%">
