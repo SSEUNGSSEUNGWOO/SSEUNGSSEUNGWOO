@@ -35,23 +35,13 @@
       <sub>인사이트 83편 자동 발행 · 레터 14호 발송 (2026.12 기준) · 2026.05 ~</sub>
     </td>
   </tr>
-  <tr valign="top">
-    <td width="50%">
-      <a href="https://github.com/SSEUNGSSEUNGWOO/agent-pipeline"><img src="assets/agent-pipeline.svg" width="100%" alt="Agent Pipeline — 작업, 검토, 수정을 검토자가 통과시킬 때까지 반복"></a>
-      <b><a href="https://github.com/SSEUNGSSEUNGWOO/agent-pipeline">Agent Pipeline</a></b><br>
-      검토자가 통과시킬 때까지 작업 → 검토 → 수정을 반복시키는 에이전트 실행기.<br>
-      <sub>개인 도구 · 2026.03 ~</sub>
-    </td>
-    <td width="50%">
-      <b>소스 공개 범위</b><br>
-      조달핏은 운영 중인 서비스라, 교육 운영 시스템 · CBT · DAEASY는 회사 자산이라 소스가 비공개입니다. 대신 각 사례 문서에 배경 · 설계 결정 · 트레이드오프 · 남은 과제를 적어 두었습니다. 코드는 면접에서 화면 공유로 설명할 수 있습니다.<br><br>
-      Agent Pipeline과 아래 실험 저장소는 코드가 공개돼 있습니다.
-    </td>
-  </tr>
 </table>
+
+조달핏은 운영 중인 서비스라, 교육 운영 시스템 · Public-AI · DAEASY는 회사 자산이라 소스가 비공개입니다. 대신 각 사례 문서에 배경 · 설계 결정 · 트레이드오프 · 남은 과제를 적어 두었습니다. 코드는 면접에서 화면 공유로 설명할 수 있습니다. 아래 실험 저장소는 코드가 공개돼 있습니다.
 
 ## AI · ML 실험
 
+- [Agent Pipeline](https://github.com/SSEUNGSSEUNGWOO/agent-pipeline) — 검토자가 통과시킬 때까지 작업 → 검토 → 수정을 반복시키는 에이전트 실행기. 검토 결과를 PASS/FAIL 스키마로 강제하고 반복 상한을 둔 229줄짜리 개인 도구
 - [newszips](https://github.com/SSEUNGSSEUNGWOO/newszips) — KLUE-BERT를 파인튜닝해 뉴스를 6개 분야로 분류하고, TF-IDF 핵심어 → 요약 → t-SNE 시각화까지 잇는 파이프라인
 - [Alpha Agents](https://github.com/SSEUNGSSEUNGWOO/Alpha-agents) — LangGraph로 분석 → 예측 → 리스크 → 실행을 잇고, XGBoost 모델을 시간순 분할로 학습 · 주간 재학습
 - [rag](https://github.com/SSEUNGSSEUNGWOO/rag) — 청킹 6종 × 임베딩 2종으로 문서를 넣고, 벡터 + BM25 결합 검색과 리랭커까지 구현 (품질 평가는 미완)
