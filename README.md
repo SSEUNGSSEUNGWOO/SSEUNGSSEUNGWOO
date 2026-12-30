@@ -15,18 +15,18 @@
       <sub>30일 방문자 약 1.7만 명 · 가입 190여 명 (2026.12 기준) · 개인 서비스 · 2026.05 ~</sub>
     </td>
     <td width="50%">
-      <a href="https://github.com/SSEUNGSSEUNGWOO/ems-casestudy"><img src="assets/ems.png" width="100%" alt="교육 운영 시스템 대시보드"></a>
-      <b><a href="https://github.com/SSEUNGSSEUNGWOO/ems-casestudy">교육 운영 시스템</a></b><br>
-      모집부터 수료 · 결과보고까지, 교육 사업 운영을 한곳에서 처리하는 시스템.<br>
-      <sub>기수 41개 · 지원 8,180건 · 수료 1,449명 · 행안부 · NIA AI 챔피언 사업 · 2026.04 ~</sub>
-    </td>
-  </tr>
-  <tr valign="top">
-    <td width="50%">
       <a href="https://public-ai.kr"><img src="assets/cbt.png" width="100%" alt="Public-AI 첫 화면"></a>
       <b><a href="https://github.com/SSEUNGSSEUNGWOO/cbt-casestudy">Public-AI</a></b> · <a href="https://public-ai.kr">public-ai.kr</a><br>
       출제부터 실시간 화상 감독 · 채점까지, 온라인 시험을 한곳에서 치르는 평가 플랫폼.<br>
       <sub>최대 동시 응시 108명 · 누적 1,466명 · 2026.07 ~</sub>
+    </td>
+  </tr>
+  <tr valign="top">
+    <td width="50%">
+      <a href="https://github.com/SSEUNGSSEUNGWOO/ems-casestudy"><img src="assets/ems.png" width="100%" alt="교육 운영 시스템 대시보드"></a>
+      <b><a href="https://github.com/SSEUNGSSEUNGWOO/ems-casestudy">교육 운영 시스템</a></b><br>
+      모집부터 수료 · 결과보고까지, 교육 사업 운영을 한곳에서 처리하는 시스템.<br>
+      <sub>기수 41개 · 지원 8,180건 · 수료 1,449명 · 행안부 · NIA AI 챔피언 사업 · 2026.04 ~</sub>
     </td>
     <td width="50%">
       <a href="https://daeasy.co.kr"><img src="assets/daeasy.png" width="100%" alt="DAEASY 첫 화면"></a>
