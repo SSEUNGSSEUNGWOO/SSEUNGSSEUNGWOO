@@ -12,7 +12,7 @@
       <a href="https://jodalfit.co.kr"><img src="assets/jodalfit.png" width="100%" alt="조달핏 첫 화면"></a>
       <b><a href="https://github.com/SSEUNGSSEUNGWOO/jodalfit-casestudy">조달핏</a></b> · <a href="https://jodalfit.co.kr">jodalfit.co.kr</a><br>
       회사 이름만 넣으면 검토할 만한 나라장터 입찰공고를 추려 주는 추천 서비스.<br>
-      <sub>30일 방문자 16,921명 · 가입 142명 · 개인 서비스 · 2026.05 ~</sub>
+      <sub>30일 방문자 약 1.7만 명 · 가입 190여 명 (2026.12 기준) · 개인 서비스 · 2026.05 ~</sub>
     </td>
     <td width="50%">
       <a href="https://github.com/SSEUNGSSEUNGWOO/ems-casestudy"><img src="assets/ems.png" width="100%" alt="교육 운영 시스템 대시보드"></a>
