@@ -32,7 +32,7 @@
       <a href="https://daeasy.co.kr"><img src="assets/daeasy.png" width="100%" alt="DAEASY 첫 화면"></a>
       <b><a href="https://github.com/SSEUNGSSEUNGWOO/daeasy-casestudy">DAEASY</a></b> · <a href="https://daeasy.co.kr">daeasy.co.kr</a><br>
       인사이트 글을 자동으로 발행해 교육 문의를 받는 B2B 사이트.<br>
-      <sub>고객 회원 · 어드민 · 자동 발행 2종 · 2026.05 ~</sub>
+      <sub>인사이트 83편 자동 발행 · 레터 14호 발송 (2026.12 기준) · 2026.05 ~</sub>
     </td>
   </tr>
   <tr valign="top">
